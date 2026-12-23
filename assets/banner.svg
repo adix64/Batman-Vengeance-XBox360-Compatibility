@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Batman: Vengeance — Xbox 360 Compatibility</title>
+  <desc id="desc">An original navy and gold typographic header with geometric Gotham-inspired skyline decoration for an independent community configuration project.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="1"><stop stop-color="#0a1525"/><stop offset="1" stop-color="#162c42"/></linearGradient>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f5e1b5"/><stop offset="1" stop-color="#bea16d"/></linearGradient>
+    <radialGradient id="glow" cx="82%" cy="30%" r="70%"><stop stop-color="#36526a" stop-opacity=".42"/><stop offset="1" stop-color="#142334" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#90a7b5" stroke-opacity=".05"/></pattern>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1280v400H0z"/>
+  <path fill="url(#glow)" d="M0 0h1280v400H0z"/>
+  <path fill="url(#grid)" d="M0 0h1280v400H0z"/>
+  <g fill="#071220" opacity=".55">
+    <path d="M690 400V330h26V283h16V246h16v37h21v117zm91 0V266h20V233h38v33h15v134zm97 0V302h17V213h17v-44h6v44h15v89h26v98zm109 0V250h21V202h46v48h19v150zm105 0V284h24V242h35v42h22v116zm99 0V232h18v-59h27v59h29v168z"/>
+  </g>
+  <path d="M64 46H1216M64 354H1216" stroke="#d7bd85" stroke-opacity=".30"/>
+  <path d="M64 46h82M64 354h82" stroke="#d7bd85" stroke-width="3"/>
+  <path d="M842 84v205" stroke="#d7bd85" stroke-opacity=".32"/>
+  <text x="64" y="91" fill="#93a9bc" font-family="Arial,sans-serif" font-size="12" letter-spacing="4">PRESERVATION · INTEROPERABILITY · COMMUNITY</text>
+  <text x="60" y="191" fill="url(#gold)" font-family="Impact,Arial Narrow,Arial,sans-serif" font-size="100" letter-spacing="8" textLength="548" lengthAdjust="spacingAndGlyphs">BATMAN</text>
+  <text x="65" y="257" fill="#edf1f3" font-family="Arial,sans-serif" font-weight="700" font-size="39" letter-spacing="12" textLength="548" lengthAdjust="spacingAndGlyphs">VENGEANCE</text>
+  <text x="67" y="307" fill="#9db2c5" font-family="Arial,sans-serif" font-size="15" letter-spacing="2">A RETURN TO GOTHAM.</text>
+  <path d="M890 117h35" stroke="#8ac640" stroke-width="4"/>
+  <text x="890" y="162" fill="#edf1f3" font-family="Arial,sans-serif" font-weight="700" font-size="29">XBOX 360</text>
+  <text x="890" y="195" fill="#d5bb87" font-family="Arial,sans-serif" font-size="18" letter-spacing="2">COMPATIBILITY</text>
+  <text x="890" y="251" fill="#9db2c5" font-family="Arial,sans-serif" font-size="14">One matched configuration.</text>
+  <text x="890" y="275" fill="#9db2c5" font-family="Arial,sans-serif" font-size="14">Your unchanged game.</text>
+  <text x="67" y="380" fill="#6d859b" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">AN INDEPENDENT COMMUNITY PROJECT</text>
+  <text x="1216" y="380" text-anchor="end" fill="#6d859b" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">MAINTAINED BY ADIX64</text>
+</svg>

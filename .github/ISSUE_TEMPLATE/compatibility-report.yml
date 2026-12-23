@@ -1,0 +1,46 @@
+name: Compatibility report
+description: Report a console result or a specific installation problem.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe the exact build and result. Do not attach ROMs, XBEs, BIOS,
+        emulator binaries, credentials, or personal saves. Hashes and descriptions are enough.
+  - type: input
+    id: console
+    attributes:
+      label: Console, dashboard, and controller
+      description: Include console model if known, dashboard/version, and controller/player number.
+    validations:
+      required: true
+  - type: textarea
+    id: identity
+    attributes:
+      label: Executable and loader identity
+      description: Paste the read-only verifier output, or provide XBE title ID, filename identifier, SHA-256 and loader hash.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: Loader route
+      options:
+        - Manual config loader renamed to xefu7.xex
+        - XeFu Spoofer - Xefu7 with Config Loader
+        - Other or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Steps and actual result
+      description: Describe the exact screen/action, expected behavior, actual behavior, and any active dashboard plugins.
+    validations:
+      required: true
+  - type: textarea
+    id: coverage
+    attributes:
+      label: What was actually tested?
+      description: Menus, gameplay contexts, controls, save/reload, levels and session duration. Mark anything untested.
